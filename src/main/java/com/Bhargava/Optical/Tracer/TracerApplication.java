@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class TracerApplication {
 
 	public static void main(String[] args) {
+		
 		SpringApplication.run(TracerApplication.class, args);
 	}
 
